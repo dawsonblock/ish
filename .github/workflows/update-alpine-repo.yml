@@ -1,9 +1,6 @@
 name: "Update Repo"
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "0 0 * * 6"
-
 jobs:
   update:
     if: github.repository == 'ish-app/ish'
